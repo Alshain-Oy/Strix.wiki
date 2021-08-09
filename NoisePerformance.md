@@ -1,6 +1,6 @@
 # Strix Noise performance
 
-All measurements are done placing the load resistor into a shielded box. RMS noise was measured with 20 samples/s sample rate and total integration time was N * sample rate.
+All measurements were done by placing the load resistor into a shielded box and applying a constant voltage over it. RMS noise was measured with 20 samples/s sample rate and total integration time was N * sample rate.
 
 ## 1 k&#8486; load resistor
 
