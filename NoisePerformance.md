@@ -50,7 +50,7 @@ All measurements were done by placing the load resistor into a shielded box and 
 | Voltage | Noise, N = 1 | N = 5 | N = 10 | N = 20 | N = 50 | N = 100 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 19,5V | 140µV | 93µV   | 95µV  | 72µV  | 87µV  | 57µV  |
-| 15V   | 138V  | 135µV  | 64µV  | 68µV  | 52µV  | 55µV  |
+| 15V   | 138µV  | 135µV  | 64µV  | 68µV  | 52µV  | 55µV  |
 | 10V   | 118µV | 86µV   | 67µV  | 56µV  | 42µV  | 48µV  |
 | 5V    | 116µV | 68µV   | 68µV  | 52µV  | 66µV  | 27µV  |
 | 2.5V  | 102µV | 46µV   | 32µV  | 18µV  | 19µV  | 16µV  |
