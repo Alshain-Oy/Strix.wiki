@@ -5,21 +5,21 @@
 - Max voltage range: -20 V .. 20 V
 - Max current range: -10 mA .. 10 mA
 - Voltage ranges:
-  - 20 V
-  - 2.5 V
-  - 0.3 V
+  - &#177;20 V
+  - &#177;2.5 V
+  - &#177;0.3 V
 - Current ranges:
-  - 10 mA
-  - 100 µA
-  - 1 µA
-  - 100 nA
+  - &#177;10 mA
+  - &#177;100 µA
+  - &#177;1 µA
+  - &#177;100 nA
 - DC accuracy: <0.1% ( calibrated against Keysight 34461A )
   - Mean drive voltage error: 15 ppm
   - Mean voltage measurement error: 5 ppm
   - Mean drive current error: 150 ppm
   - Mean current measurement error: 50 ppm
 - Integrated temperature stabilization to reduce drifts and gain errors
-- Noise equivalent number of digits: 4.8 digits
+- Noise equivalent number of digits: 5 digits
 
 ## Installation
 
