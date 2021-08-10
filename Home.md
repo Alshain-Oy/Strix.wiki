@@ -52,5 +52,5 @@ All SMA connector shields are connected to the system ground.
 
 [[/images/current-flow.png|Current flow]]
 
-Strix uses a transimpendace amplifier to measure current so all measurements must be ground-referenced.
+Strix uses a transimpendace amplifier to measure current so DUT must be floating.
 
