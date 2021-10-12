@@ -9,3 +9,11 @@ As Strix uses essentially what is low-side current measurement, conventional wir
 In order to minimise leakage between *Drive+* and *Drive-* ( and between rest of the system ), guarding should be done by connecting the measurement guard to Strix system ground via the SMA connector shroud. As Strix uses a transimpendace amplifier to measure current, the *Drive-* terminal is not a "true ground" but it is driven to ground by the circuitry. Therefore in order to minimise any stray currents etc, voltage difference between *Drive-* and system ground should be kept as small as possible.
 
 [[/images/triax-conn.png|Triaxial connection]]
+
+## Three-electrode electrochemical cell
+
+Standard three-electrode cell consists of *reference electode*, *working electrode* and *counter electode*. Voltage between *reference electrode* and *working electode* is measured / adjusted and current flowing between *working electrode* and *counter electrode* is measured.
+
+In order to accomplish this behaviour, 4-wire mode is used. *Sense+* is connected to *working electrode* and *Sense-* is connected to *reference electrode*. *Drive+* is connected to *working electrode* and *Drive-* to *counter electrode*. 
+
+[[/images/echem-conn.png|Three-electrode electrochemical cell connection]]
