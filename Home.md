@@ -19,8 +19,8 @@
   - Mean drive current error: 150 ppm
   - Mean current measurement error: 50 ppm
 - Integrated temperature stabilization to reduce drifts and gain errors
-- Noise equivalent number of digits: 5 digits
-( 200ms integration time )
+- Noise equivalent number of digits: 5 digits ( 200ms integration time )
+
 ## Installation
 
 **Software requirements:**
