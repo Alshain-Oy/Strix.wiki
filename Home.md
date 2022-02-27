@@ -12,7 +12,7 @@
   - &#177;10 mA
   - &#177;100 µA
   - &#177;1 µA
-  - &#177;100 nA
+  - &#177;10 nA
 - DC accuracy: <0.1% ( calibrated against Keysight 34461A )
   - Mean drive voltage error: 15 ppm
   - Mean voltage measurement error: 5 ppm
