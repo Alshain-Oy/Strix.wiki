@@ -1,6 +1,6 @@
 # Virtual ground performance
 
-Strix uses a transimpendance amplifier to measure current. This creates a virtual ground node to the *Drive-* input.  
+Strix uses a transimpendance amplifier to measure current and this creates a virtual ground node at the *Drive-* input. Virtual ground potential follows closely the true ground of the system.
 
 ## 10mA range
 [[/images/graphs/vgnd_10mA.png|10mA range]]
