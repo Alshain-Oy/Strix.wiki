@@ -1,7 +1,7 @@
 #  Example: Schottky diode
 
 ## IV curve
-[[[/images/graphs/schottky-iv1.png|Schottky diode IV curve]]](IV curve)
+[<img src="images/graphs/schottky-iv1.png">](images/graphs/schottky-iv1.png)
 
 ## Connection diagram
 [[/images/conn-schottky.png|Schottky diode connection diagram]]
