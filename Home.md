@@ -39,7 +39,7 @@
 - *Sense+* Positive terminal for 4-wire operation
 - *Sense-* Negative terminal for 4-wire operation
 - *Drive-* Negative drive terminal, all current flowing out from _Drive+_ must go into this terminal
-- *Ext* Additional voltage input ( range: -1.5V .. 1.5V )
+- *Ext* Additional voltage input ( range: -2.5V .. 2.5V )
 
 All SMA connector shields are connected to the system ground.
 
