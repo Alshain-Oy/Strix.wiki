@@ -1,4 +1,4 @@
-#  Example: Schottky diode
+# Schottky diode IV curve measurement
 
 ## IV curve
 [<img src="images/graphs/schottky-iv1.png">](images/graphs/schottky-iv1.png)
