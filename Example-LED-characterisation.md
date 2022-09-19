@@ -10,6 +10,9 @@
 ## Connection diagram
 [[/images/conn-led.png|LED + PD connection diagram]]
 
+### Wiring the photodiode to the Ext connector
+[[/images/conn-led-ext.png|Ext connector wiring]]
+
 ## Code
 ```python
 #!/usr/bin/env python3
