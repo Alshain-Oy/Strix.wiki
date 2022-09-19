@@ -11,7 +11,7 @@ To get the best performance out of Strix, it is advisable to disable heaters dur
 
 # Disable heaters before measurements
 smu.write( libStrix.PARAM_THERMAL_MODE, libStrix.MODE_HEATER_OFF )
-time.sleep( 0.5 )  # a small dwell time before continuing
+
 
 # Do some measurements... eg.
 I = smu.measure_current()
