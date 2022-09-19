@@ -1,4 +1,4 @@
-# LED IV and light output characterisation
+# JFET characterisation using 2 Strix units
 
 ## IV curves
 [<img src="images/graphs/jfet-curves.png">](images/graphs/jfet-curves.png)
