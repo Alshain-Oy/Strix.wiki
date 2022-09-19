@@ -61,7 +61,7 @@ while v_current < v_stop:
 
 smu.enable_output( False )
 
-# py measure-led-response.py > led-response.dat
+# py measure-led-response.py COMx > led-response.dat
 ```
 
 

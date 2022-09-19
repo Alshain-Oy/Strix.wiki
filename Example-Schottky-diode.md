@@ -48,5 +48,5 @@ while v_current < v_stop:
 
 smu.enable_output( False )
 
-# py measure-schottky.py > schottky.dat
+# py measure-schottky.py COMx > schottky.dat
 ```
