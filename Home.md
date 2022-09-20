@@ -16,6 +16,9 @@
 - DC accuracy: <0.02%
 - Integrated temperature stabilization to reduce drifts and gain errors
 - Noise equivalent number of digits: 5 digits ( 200ms integration time )
+- Sub-picoamp current sensitivity at 10nA range
+- Up to 32 Strix units can be daisy-chained together
+- Made in Finland
 
 ## Installation
 
