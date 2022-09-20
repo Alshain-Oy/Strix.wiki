@@ -18,6 +18,7 @@
 - Noise equivalent number of digits: 5 digits ( 200ms integration time )
 - Sub-picoamp current sensitivity at 10nA range
 - Up to 32 Strix units can be daisy-chained together
+- Connectors: 6x SMA (front panel), 1x 2.6 DC jack, 2x DSUB9
 - Made in Finland
 
 ## Installation
