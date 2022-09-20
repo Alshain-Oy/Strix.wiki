@@ -13,7 +13,7 @@
   - &#177;100 µA
   - &#177;1 µA
   - &#177;10 nA
-- DC accuracy: <0.02%
+- DC accuracy: <0.02% with factory calibration
 - Integrated temperature stabilization to reduce drifts and gain errors
 - Noise equivalent number of digits: 5 digits ( 200ms integration time )
 - Sub-picoamp current sensitivity at 10nA range
