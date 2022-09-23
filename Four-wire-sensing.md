@@ -1,6 +1,6 @@
 # Four-wire sensing
 
-[Four-wire sensing](https://en.wikipedia.org/wiki/Four-terminal_sensing) (also know as 4-terminal sensing, Kelvin connection) is a method for reducing errors caused by wiring used for measurements. As the name implies, 4-wire sensing uses four measurement leads, two for current and two for measuring voltage difference. When the voltage difference is measured (using the sense leads) right at the device under test, voltage drop caused by lead resistance is cancelled out.
+[Four-wire sensing](https://en.wikipedia.org/wiki/Four-terminal_sensing) (also know as 4-terminal sensing, Kelvin connection) is a method for reducing errors caused by wiring in measurements. As the name implies, 4-wire sensing uses four measurement leads, two for current and two for measuring voltage difference. When the voltage difference is measured (using the sense leads) right at the device under test, voltage drop caused by lead resistance is cancelled out.
 
 Four-wire mode is enabled in Strix by writing to corresponding parameter:
 
