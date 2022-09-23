@@ -10,7 +10,7 @@ smu.write( libStrix.PARAM_4WIRE_MODE, libStrix.ENABLE_4WIRE_MODE )
 smu.write( libStrix.PARAM_4WIRE_MODE, libStrix.DISABLE_4WIRE_MODE )
 ```
 
-When 4-wrire mode is enabled, the feedback of the drive amplifier is switched from _Drive+_ to the output of the sense diffrential amplifier so that when using 4-wire mode and voltage drive, output is driven to produce target voltge across sense inputs.
+When 4-wrire mode is enabled, the feedback of the drive amplifier is switched from _Drive+_ to the output of the sense diffrential amplifier so that when using 4-wire mode and voltage drive, output is driven to produce target voltage across sense inputs.
 
 ## Connection diagram
 
