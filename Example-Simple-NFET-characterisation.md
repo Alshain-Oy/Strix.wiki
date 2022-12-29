@@ -1,4 +1,4 @@
-# Simple NFET characterisation with Strix and a power supply
+# Simple NFET characterisation with a Strix and a power supply
 
 ## IV curves
 [<img src="images/graphs/nfet-simple.png">](images/graphs/nfet-simple.png)
@@ -25,9 +25,8 @@ com = serial.Serial( sys.argv[1], 460800, timeout = 2.5 )
 # Connect to Strix
 smu = libStrix.Strix( com, 1 )
 
+# Apply some averaging
 smu.write( libStrix.PARAM_AVERAGES, 5 )
-
-
 
 smu.enable_output( True )
 
@@ -38,7 +37,9 @@ for Vgate in VGS:
     
     smu.set_drive_voltage( Vgate )
     time.sleep(0.1) # small dwell time
+    
     Ids = smu.measure_current()
+    
     print( Vgate, Ids, file = sys.stderr )
     print( Vgate, Ids )
     
